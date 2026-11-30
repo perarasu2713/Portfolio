@@ -157,7 +157,7 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     description:
       'I built a driver monitoring system that tracks eye closure, blinking and yawning with MediaPipe Face Mesh, using Eye and Mouth Aspect Ratios. It sounds voice and audio alarms, shows live stats on a Flask dashboard, and sends GPS-tagged emergency alerts through Telegram with a Gmail SMTP fallback.',
     tags: ['Python', 'OpenCV', 'MediaPipe', 'Flask', 'SQLite', 'Telegram Bot API'],
-    // liveUrl: 'https://example.com',
+     liveUrl: 'https://neurodrive-ai-715536387364.asia-south1.run.app',
      repoUrl: 'https://github.com/perarasu2713/AI_Diver_Drowsiness_Detection',
   },
   {
