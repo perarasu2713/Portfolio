@@ -123,6 +123,9 @@ Tracks eye closure, blinking and yawning in real time using **MediaPipe Face Mes
 - 👥 Emergency contact management, alert history and CSV-based monitoring data
 
 **Tech:** `Python` `OpenCV` `MediaPipe` `Flask` `SQLite` `JavaScript` `Telegram Bot API` `SMTP`
+<a href="https://neurodrive-ai-715536387364.asia-south1.run.app">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-Open_App-ff2a3b?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a0a0f" alt="Live demo" />
+</a>
 
 ---
 
