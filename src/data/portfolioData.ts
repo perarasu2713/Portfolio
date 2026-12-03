@@ -170,7 +170,7 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     description:
       'I built a finance app for tracking income, expenses and spending patterns, with a responsive React dashboard and interactive Chart.js visuals. It runs on REST APIs with MongoDB storage, JWT authentication and personalised spending insights.',
     tags: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Chart.js', 'JWT'],
-    // liveUr: 'https://example.com',
+     liveUrl: 'https://smart-finance-tracker-1aki.vercel.app/',
      repoUrl: 'https://github.com/perarasu2713/Smart_Finance_Tracker',
   },
   // Projects 3–6 are placeholders: replace with finished work before publishing.
