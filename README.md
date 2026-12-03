@@ -140,6 +140,9 @@ A finance application to track income, expenses and spending patterns.
 - 🔐 **JWT authentication** and personalised spending insights
 
 **Tech:** `React.js` `Node.js` `Express.js` `MongoDB` `Chart.js` `JWT` `REST APIs`
+<a href="https://smart-finance-tracker-1aki.vercel.app/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-Open_App-ff2a3b?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a0a0f" alt="Live demo" />
+</a>
 
 > 🔗 Find the source code for my projects on my [GitHub profile](https://github.com/perarasu2713).
 
