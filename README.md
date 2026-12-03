@@ -123,6 +123,9 @@ Tracks eye closure, blinking and yawning in real time using **MediaPipe Face Mes
 - 👥 Emergency contact management, alert history and CSV-based monitoring data
 
 **Tech:** `Python` `OpenCV` `MediaPipe` `Flask` `SQLite` `JavaScript` `Telegram Bot API` `SMTP`
+<a href="https://neurodrive-ai-715536387364.asia-south1.run.app">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-Open_App-ff2a3b?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a0a0f" alt="Live demo" />
+</a>
 
 ---
 
@@ -137,6 +140,9 @@ A finance application to track income, expenses and spending patterns.
 - 🔐 **JWT authentication** and personalised spending insights
 
 **Tech:** `React.js` `Node.js` `Express.js` `MongoDB` `Chart.js` `JWT` `REST APIs`
+<a href="https://smart-finance-tracker-1aki.vercel.app/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-Open_App-ff2a3b?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a0a0f" alt="Live demo" />
+</a>
 
 > 🔗 Find the source code for my projects on my [GitHub profile](https://github.com/perarasu2713).
 
